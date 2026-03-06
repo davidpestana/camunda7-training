@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1n74z15" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.44.0" modeler:executionPlatform="Camunda Platform" modeler:executionPlatformVersion="7.24.0">
+  <bpmn:process id="approval-processs" name="approval-pprocess" isExecutable="true">
+    <bpmn:startEvent id="Event_0onq6jn">
+      <bpmn:outgoing>Flow_0ibjyg7</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:endEvent id="Event_168q8mc">
+      <bpmn:incoming>Flow_06xp6zg</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:userTask id="Activity_0i0fwwv">
+      <bpmn:incoming>Flow_0ibjyg7</bpmn:incoming>
+      <bpmn:outgoing>Flow_06xp6zg</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:sequenceFlow id="Flow_0ibjyg7" sourceRef="Event_0onq6jn" targetRef="Activity_0i0fwwv" />
+    <bpmn:sequenceFlow id="Flow_06xp6zg" sourceRef="Activity_0i0fwwv" targetRef="Event_168q8mc" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="approval-processs">
+      <bpmndi:BPMNShape id="Event_0onq6jn_di" bpmnElement="Event_0onq6jn">
+        <dc:Bounds x="232" y="82" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_168q8mc_di" bpmnElement="Event_168q8mc">
+        <dc:Bounds x="232" y="272" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_0i0fwwv_di" bpmnElement="Activity_0i0fwwv">
+        <dc:Bounds x="200" y="160" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0ibjyg7_di" bpmnElement="Flow_0ibjyg7">
+        <di:waypoint x="250" y="118" />
+        <di:waypoint x="250" y="160" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_06xp6zg_di" bpmnElement="Flow_06xp6zg">
+        <di:waypoint x="250" y="240" />
+        <di:waypoint x="250" y="272" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
